@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/stock-summary/layout,_N_T_/stock-summary/page,_N_T_/stock-summary"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/stock-summary/__PAGE__",
+    "/stock-summary",
+    "/_index",
+    "/_head"
+  ]
+}

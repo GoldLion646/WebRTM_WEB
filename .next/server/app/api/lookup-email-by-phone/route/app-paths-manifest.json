@@ -1,0 +1,3 @@
+{
+  "/api/lookup-email-by-phone/route": "app/api/lookup-email-by-phone/route.js"
+}

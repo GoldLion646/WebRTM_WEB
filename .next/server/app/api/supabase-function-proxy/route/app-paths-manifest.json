@@ -1,0 +1,3 @@
+{
+  "/api/supabase-function-proxy/route": "app/api/supabase-function-proxy/route.js"
+}

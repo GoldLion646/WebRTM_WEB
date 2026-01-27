@@ -1,0 +1,11 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/daily-report/route": "/api/daily-report",
+  "/api/daily-summary/route": "/api/daily-summary",
+  "/api/lookup-email-by-phone/route": "/api/lookup-email-by-phone",
+  "/api/supabase-function-proxy/route": "/api/supabase-function-proxy",
+  "/daily-summary/page": "/daily-summary",
+  "/page": "/",
+  "/stock-summary/page": "/stock-summary"
+}
