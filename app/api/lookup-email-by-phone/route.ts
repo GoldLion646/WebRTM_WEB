@@ -88,3 +88,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Internal server error" }, { status: 500, headers: corsHeaders })
   }
 }
+
+export const config = {
+  runtime: "edge",
+}
